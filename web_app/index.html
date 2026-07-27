@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Deteksi Longsor</title>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌋 Dashboard Deteksi Longsor</h1>
+
+<div class="card">
+  <p>Kelembaban Tanah</p>
+  <h2 id="moisture">-- %</h2>
+</div>
+
+<div class="card">
+  <p>Status Getaran</p>
+  <h2 id="vibration">--</h2>
+</div>
+
+<div class="card danger" id="dangerBox">
+  <p>Tingkat Bahaya</p>
+  <h2 id="danger">--</h2>
+</div>
+
+<p class="time" id="time">Menunggu data...</p>
+
+<script src="script.js"></script>
+</body>
+</html>
